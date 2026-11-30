@@ -1,3 +1,6 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:1b36a0d07acd0b96ec2d8da89350c68b9957d8be67eb656f1aa430d8b0bab5f5
-size 95
+newmtl Plane_Leather_mat
+Ka 0.2 0.2 0.2
+Kd 0.8 0.8 0.8
+Ks 0.1 0.1 0.1
+Ns 10
+map_Kd leather.jpg

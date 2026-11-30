@@ -1,3 +1,25 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:ec8e15c8dfb13a065359b6a5caade023f57f37fdf81dc3b8fda322d853b8e713
-size 402
+# Simple Quad for Testing
+mtllib Quad.mtl
+o Quad
+
+# Vertices (x, y, z) - A 2x2 unit quad on the XZ plane
+v -1.0 0.0  1.0
+v  1.0 0.0  1.0
+v  1.0 0.0 -1.0
+v -1.0 0.0 -1.0
+
+# Texture Coordinates (u, v)
+vt 0.0 0.0
+vt 1.0 0.0
+vt 1.0 1.0
+vt 0.0 1.0
+
+# Normals (nx, ny, nz)
+vn 0.0 1.0 0.0
+
+# Material use
+usemtl TestMaterial
+
+# Faces (v/vt/vn)
+f 1/1/1 2/2/1 3/3/1
+f 1/1/1 3/3/1 4/4/1

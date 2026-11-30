@@ -1,3 +1,7 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:3bc1729a5ccf1f59ca4867be39fe6294ca9beaa234a33aafa3da5576cd808929
-size 133
+# Simple Material for Testing
+newmtl TestMaterial
+Ka 0.2 0.2 0.2
+Kd 0.8 0.8 0.8
+Ks 1.0 1.0 1.0
+Ns 100
+map_Kd Quad_diffuse.png

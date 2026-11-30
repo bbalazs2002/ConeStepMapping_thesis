@@ -1,3 +1,6 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:5628d52f6dcdee68ce162a5912300d1bef7f64f77dd642e10b1cbb2754ffc349
-size 91
+newmtl Plane_Stone_mat
+Ka 0.2 0.2 0.2
+Kd 0.8 0.8 0.8
+Ks 0.1 0.1 0.1
+Ns 10
+map_Kd stone.jpg

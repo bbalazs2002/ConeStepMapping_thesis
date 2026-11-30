@@ -1,10 +1,3 @@
-*.png filter=lfs diff=lfs merge=lfs -text
-*.obj filter=lfs diff=lfs merge=lfs -text
-*.mtl filter=lfs diff=lfs merge=lfs -text
-*.jpg filter=lfs diff=lfs merge=lfs -text
-*.jpeg filter=lfs diff=lfs merge=lfs -text
-*.webp filter=lfs diff=lfs merge=lfs -text
-*.tiff filter=lfs diff=lfs merge=lfs -text
 # Test assets are small text/binary fixtures, not large media files
 tests/**/*.obj filter= diff= merge= text
 tests/**/*.mtl filter= diff= merge= text

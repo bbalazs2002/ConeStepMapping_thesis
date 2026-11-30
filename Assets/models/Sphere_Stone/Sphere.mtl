@@ -1,3 +1,6 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:41b2180c53459477b67bd6f2f344c1f6127924552457c4c975c1381b372a6912
-size 92
+newmtl Sphere_Stone_mat
+Ka 0.2 0.2 0.2
+Kd 0.8 0.8 0.8
+Ks 0.1 0.1 0.1
+Ns 10
+map_Kd stone.jpg

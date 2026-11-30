@@ -1,3 +1,6 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:014a124269a7fd8c27e1e515634b56f2e9237aecb5a51fc71cf8af306cafe8b9
-size 92
+newmtl Sphere_Earth_mat
+Ka 0.2 0.2 0.2
+Kd 0.8 0.8 0.8
+Ks 0.1 0.1 0.1
+Ns 10
+map_Kd earth.jpg

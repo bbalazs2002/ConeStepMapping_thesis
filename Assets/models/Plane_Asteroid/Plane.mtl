@@ -1,3 +1,6 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:6712ec5f35896b05c7a83fe89bc0d802d83e19c8aa6cb968b0a88939334f018b
-size 97
+newmtl Plane_Asteroid_mat
+Ka 0.2 0.2 0.2
+Kd 0.8 0.8 0.8
+Ks 0.1 0.1 0.1
+Ns 10
+map_Kd asteroid.jpg

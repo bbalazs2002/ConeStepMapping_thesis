@@ -1,3 +1,6 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:31baf6ba6823007644de8e8e55b51b9816e7ae18c463fa6a4e251e74b4a0aa4b
-size 96
+newmtl Sphere_Leather_mat
+Ka 0.2 0.2 0.2
+Kd 0.8 0.8 0.8
+Ks 0.1 0.1 0.1
+Ns 10
+map_Kd leather.jpg

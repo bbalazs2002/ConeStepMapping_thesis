@@ -1,3 +1,257 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:8099ce17bff7c874ba119a1a3eee3d3eede5c3768e4aeb150202c6ff2dd8120e
-size 3789
+# Blender 4.5.3 LTS MTL File: 'None'
+# www.blender.org
+
+newmtl None
+Kd 0.800000 0.800000 0.800000
+Ks 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+Pr 0.292893
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl eqbluefrontmat
+Ks 1.000000 1.000000 1.000000
+Ni 1.000000
+d 1.000000
+illum 2
+Pr 0.690035
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd eqfront1.jpg
+map_Ke eqfront1.jpg
+
+newmtl eqdoorsmat
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+Pr 0.690035
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd doors.jpg
+
+newmtl eqdownmat
+Ks 0.185000 0.185000 0.185000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+Pr 0.690035
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd eqdownmap.jpg
+
+newmtl eqdownmat_NONE
+Ks 0.185000 0.185000 0.185000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+Pr 0.690035
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd eqdownmap.jpg
+
+newmtl eqgreen1mat
+Ks 1.000000 1.000000 1.000000
+Ni 1.000000
+d 1.000000
+illum 2
+Pr 0.690035
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd eqgreen1.jpg
+map_Ke eqgreen1.jpg
+
+newmtl eqgreen2lightmat
+Ks 1.000000 1.000000 1.000000
+Ni 1.000000
+d 1.000000
+illum 2
+Pr 0.690035
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd eqgreen2.jpg
+map_Ke eqgreen2.jpg
+
+newmtl eqredlight
+Ks 1.000000 1.000000 1.000000
+Ni 1.000000
+d 1.000000
+illum 2
+Pr 0.690035
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd eqred.jpg
+map_Ke eqred.jpg
+
+newmtl eqredlight_eqred.jpg
+Ks 1.000000 1.000000 1.000000
+Ni 1.000000
+d 1.000000
+illum 2
+Pr 0.690035
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd eqred.jpg
+map_Ke eqred.jpg
+
+newmtl eqside1mat
+Ks 1.000000 1.000000 1.000000
+Ni 1.000000
+d 1.000000
+illum 2
+Pr 0.690035
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd eqsidemap1.jpg
+map_Ke eqsidemap1.jpg
+
+newmtl eqside2mat
+Ks 1.000000 1.000000 1.000000
+Ni 1.000000
+d 1.000000
+illum 2
+Pr 0.690035
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd eqsidemap2.jpg
+map_Ke eqsidemap2.jpg
+
+newmtl eqsidemat
+Ks 0.185000 0.185000 0.185000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+Pr 0.690035
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd eqsidemap.jpg
+
+newmtl equpmap
+Ks 0.185393 0.185393 0.185393
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+Pr 0.690035
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd equpmap.jpg
+
+newmtl equpmap_NONE
+Ks 0.185393 0.185393 0.185393
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+Pr 0.690035
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd equpmap.jpg
+
+newmtl equpmap_Untitled
+Ks 0.185393 0.185393 0.185393
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+Pr 0.690035
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd equpmap.jpg
+
+newmtl eqwhitelight
+Ks 1.000000 1.000000 1.000000
+Ni 1.000000
+d 1.000000
+illum 2
+Pr 0.690035
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd eqwhitelight.jpg
+map_Ke eqwhitelight.jpg
+
+newmtl eqwhitelight_NONE
+Ks 1.000000 1.000000 1.000000
+Ni 1.000000
+d 1.000000
+illum 2
+Pr 0.690035
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd eqwhitelight.jpg
+map_Ke eqwhitelight.jpg

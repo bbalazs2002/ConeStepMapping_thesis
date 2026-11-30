@@ -1,3 +1,6 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:b9f6cb9dd45fce2b6475c2482be2d03908c6ba843d47bda40d00f00bba11a353
-size 91
+newmtl Plane_Brick_mat
+Ka 0.2 0.2 0.2
+Kd 0.8 0.8 0.8
+Ks 0.1 0.1 0.1
+Ns 10
+map_Kd brick.jpg
