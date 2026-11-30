@@ -92,26 +92,38 @@ See [docs/GLSL_modules_readme.md](docs/GLSL_modules_readme.md) for module docume
 ### Prerequisites
 
 - Visual Studio 2022 (MSVC) with C++20
-- CMake ≥ 3.20
-- [vcpkg](https://github.com/microsoft/vcpkg) with `VCPKG_ROOT` set in your environment
+- CMake ≥ 3.21
+- Git (only needed for the automatic vcpkg bootstrap below)
 
 ### Steps
 
-```powershell
-# 1. Install dependencies (manifest mode — reads vcpkg.json automatically)
-vcpkg install --triplet x64-windows
+No manual vcpkg setup is required. If `CMAKE_TOOLCHAIN_FILE` isn't already
+set, the first configure clones and bootstraps vcpkg straight into the
+project directory and wires it up automatically — this is what makes a
+plain `git clone` or a GitHub "Download ZIP" of this repo buildable as-is,
+with just CMake and Git installed. It's a one-time step (and needs network
+access); every configure after that reuses the same local `vcpkg/`.
 
-# 2. Configure
+```powershell
+# 1. Configure (first run also bootstraps vcpkg — expect it to take a
+#    few minutes and build most dependencies from source)
+cmake -B build -DCMAKE_BUILD_TYPE=Release -A x64
+
+# 2. Build
+cmake --build build --config Release --parallel
+
+# 3. Run
+.\build\Release\CSM_thesis.exe
+```
+
+Already have vcpkg set up yourself? Pass your own toolchain file instead
+and the bootstrap step is skipped entirely:
+
+```powershell
 cmake -B build `
   -DCMAKE_TOOLCHAIN_FILE="$env:VCPKG_ROOT/scripts/buildsystems/vcpkg.cmake" `
   -DCMAKE_BUILD_TYPE=Release `
   -A x64
-
-# 3. Build
-cmake --build build --config Release --parallel
-
-# 4. Run
-.\build\Release\CSM_thesis.exe
 ```
 
 ### Building with tests
@@ -169,7 +181,7 @@ Two GitHub Actions jobs run on every push to `main`:
 │   ├── Architecture.md   # Full class inventory and design decisions
 │   ├── Testing/          # Testing plan
 │   └── *.md              # Debug layout, GLSL modules, implementation notes
-├── Assets/               # Heightmaps, 3D models, textures (not committed — gitignored)
+├── Assets/               # Heightmaps, 3D models, textures (committed)
 ├── CMakeLists.txt
 └── vcpkg.json
 ```

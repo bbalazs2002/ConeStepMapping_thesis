@@ -1,4 +1,44 @@
 cmake_minimum_required(VERSION 3.21)
+
+# --- vcpkg zero-setup bootstrap ---------------------------------------------
+# Lets anyone building from a plain source download (e.g. GitHub's "Download
+# ZIP", which has no vcpkg and no CMAKE_TOOLCHAIN_FILE set) configure
+# successfully with no manual vcpkg install step: if no toolchain file was
+# passed in, clone+bootstrap vcpkg straight into the project directory on
+# first configure, then point CMAKE_TOOLCHAIN_FILE at it. A full clone (not
+# --depth 1 / --filter=blob:none) is used deliberately: vcpkg.json pins a
+# builtin-baseline commit that a shallow/partial clone may not have the
+# objects for, and would then need extra lazy network fetches to resolve.
+if(NOT DEFINED CMAKE_TOOLCHAIN_FILE)
+    set(_vcpkg_dir "${CMAKE_CURRENT_SOURCE_DIR}/vcpkg")
+    if(NOT EXISTS "${_vcpkg_dir}/scripts/buildsystems/vcpkg.cmake")
+        message(STATUS "vcpkg not found - cloning and bootstrapping a local copy into ${_vcpkg_dir} (one-time, needs git+network)")
+        find_package(Git REQUIRED)
+        execute_process(
+            COMMAND "${GIT_EXECUTABLE}" clone https://github.com/microsoft/vcpkg.git "${_vcpkg_dir}"
+            RESULT_VARIABLE _vcpkg_clone_result
+        )
+        if(NOT _vcpkg_clone_result EQUAL 0)
+            message(FATAL_ERROR "Failed to clone vcpkg into ${_vcpkg_dir}. Install vcpkg yourself and re-run CMake with -DCMAKE_TOOLCHAIN_FILE=<vcpkg>/scripts/buildsystems/vcpkg.cmake")
+        endif()
+        if(CMAKE_HOST_WIN32)
+            set(_vcpkg_bootstrap "${_vcpkg_dir}/bootstrap-vcpkg.bat")
+            # vcpkg's own internal git checkouts of versioned port recipes
+            # (under vcpkg/buildtrees/versioning_/...) can exceed Windows'
+            # 260-char MAX_PATH once nested under a long project path,
+            # failing with "Filename too long". core.longpaths makes Git for
+            # Windows use its own \\?\-prefixed file I/O to bypass that,
+            # independent of the project's own path length.
+            execute_process(COMMAND "${GIT_EXECUTABLE}" -C "${_vcpkg_dir}" config core.longpaths true)
+        else()
+            set(_vcpkg_bootstrap "${_vcpkg_dir}/bootstrap-vcpkg.sh")
+        endif()
+        execute_process(COMMAND "${_vcpkg_bootstrap}" -disableMetrics)
+    endif()
+    set(CMAKE_TOOLCHAIN_FILE "${_vcpkg_dir}/scripts/buildsystems/vcpkg.cmake" CACHE STRING "Vcpkg toolchain file")
+endif()
+# -----------------------------------------------------------------------------
+
 project(CSM_thesis)
 
 set(CMAKE_CXX_STANDARD 20)

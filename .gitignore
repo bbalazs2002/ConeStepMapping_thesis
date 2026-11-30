@@ -23,6 +23,8 @@ CMakeUserPresets.json
 # --- vcpkg ---
 # A telepített könyvtárakat ne töltsd fel, a vcpkg.json alapján bárki újratelepítheti
 vcpkg_installed/
+# A CMakeLists.txt zero-setup bootstrap lépése ide klónozza vcpkg-t, ha hiányzik
+/vcpkg/
 
 # --- Fordító és rendszer specifikus fájlok ---
 *.sln
